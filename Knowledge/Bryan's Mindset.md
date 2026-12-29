@@ -1,5 +1,8 @@
 # Bryan's Mindset
 
+Atomic notes: [[Knowledge/Principles/Goal - 1500 Chess ELO]], [[Knowledge/Principles/Goal - 175 Lbs Lean]], [[Knowledge/Principles/Goal - 240M by 25]], [[Knowledge/Principles/Principle - Keep Your Word]], [[Knowledge/Principles/Risk Profile]]
+
+
 ## Core Drivers
 - **Money** — primary. $240M in the bank by 25 is the target. Not vague "be rich" — a number.
 - **Proving himself** — self-aware about this. Calls it narcissism, but it's really competitive fire.
